@@ -1,4 +1,4 @@
 # HorvathLabTools
 
-## SNPlice
-## RNA2DNAlign
+## [[SNPlice]]
+## [[RNA2DNAlign]]
