@@ -22,42 +22,42 @@ Categorize and count transcript reads (mate-pairs) that span a SNP locus and the
 
 -j JUNCTIONS, --junctions=JUNCTIONS
 
-Splice junctions in BED format. Junctions are represented as two exon "blocks" separated by an intron, as output by TopHat applied to the reads. Required. 
+>Splice junctions in BED format. Junctions are represented as two exon "blocks" separated by an intron, as output by TopHat applied to the reads. Required. 
 
 -o OUTPUT, --output=OUTPUT
 
-Output file. Leave empty for console ouptut. Valid output formats include text (txt extension), tsv, csv, xlsx, and xls. Console output is in text format. 
+>Output file. Leave empty for console ouptut. Valid output formats include text (txt extension), tsv, csv, xlsx, and xls. Console output is in text format. 
 
 --version
 
-show program's version number and exit. 
+>show program's version number and exit. 
 
 -h, --help
 
-Show this help message and exit. 
+>Show this help message and exit. 
 
 ### Advanced
 
 -d DIST, --distance=DIST
 
-Upper bound on the distance between SNP locus and splice junction. Default: 100. 
+>Upper bound on the distance between SNP locus and splice junction. Default: 100. 
 
 -R READTHROUGH, --readthrough=READTHROUGH
 
-Minimum number of bases required on each side of the intron-exon junction. Default: 5bp. 
+>Minimum number of bases required on each side of the intron-exon junction. Default: 5bp. 
 
 -M, --matepairs
 
-Consider read mate-pair alignments to determine splicing status. Default=False. 
+>Consider read mate-pair alignments to determine splicing status. Default=False. 
 
 -F, --full
 
-Output extra diagnostic read count fields. Default=False. 
+>Output extra diagnostic read count fields. Default=False. 
 
 -U, --uniquereads
 
-Consider only reads with distinct sequence. 
+>Consider only reads with distinct sequence. 
 
 -q, --quiet
 
-Quiet. 
+>Quiet. 
