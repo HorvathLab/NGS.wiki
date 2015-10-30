@@ -1,10 +1,12 @@
 ## Synopsis
 
-    SNPlice.py options 
+### Graphical User Interface:
 
-    SNPlice.sh options 
+    SNPlice 
 
-    SNPlice options 
+### Command-line:
+
+    SNPlice [options]
 
 ## Description
 
