@@ -18,7 +18,7 @@ Categorize and count transcript reads (mate-pairs) that span a SNP locus and the
 
 -s SNPS, --snps=SNPS
 
-Single-nucleotide-polymophisms (SNPs). Tabular and VCF format SNPs are supported. Tabular formats include txt, tsv, csv, xlsx, xls. Text files (txt) must have four spaced separated columns representing the chromosome (CHROM), locus (POS), wild-type allele nucleotide (REF), and SNP nucleotide (ALT). Other tabular formats must provide CHROM, POS, REF, ALT headings. Extra values in tabular or VCF format files are mapped to the output. Required. 
+> Single-nucleotide-polymophisms (SNPs). Tabular and VCF format SNPs are supported. Tabular formats include txt, tsv, csv, xlsx, xls. Text files (txt) must have four spaced separated columns representing the chromosome (CHROM), locus (POS), wild-type allele nucleotide (REF), and SNP nucleotide (ALT). Other tabular formats must provide CHROM, POS, REF, ALT headings. Extra values in tabular or VCF format files are mapped to the output. Required. 
 
 -j JUNCTIONS, --junctions=JUNCTIONS
 
