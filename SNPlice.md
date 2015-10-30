@@ -3,9 +3,9 @@ SNPlice is a software tool to find and evaluate the co-occurrence of single-nucl
 Download: [Current release](https://github.com/HorvathLab/NGS/releases/tag/SNPlice-1.8.0) (version 1.8.0)
 
 Tools:
-* [SNPlice](SNPliceUsage)
-* [SNPlice Combine](SNPliceCombineUsage)
+* [SNPlice](SNPlice-Usage)
+* [SNPlice Combine](SNPliceCombine-Usage)
 
 File Formats:
-* [Input File Formats](FileFormats)
-* [Output File Formats](OutputFileFormats)
+* [Input File Formats](File-Formats)
+* [Output File Formats](OutputFile-Formats)
